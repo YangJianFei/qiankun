@@ -12,6 +12,7 @@
     "start": "npm-run-all --parallel start:*",
     "start:main": "cd main && pnpm start",
     "start:sub-vue": "cd sub-vue2 && pnpm start",
+    "start:sub-vue3": "cd sub-vue3 && pnpm start",
     "start:sub-react": "cd sub-react && pnpm start",
     "build:main": "cd main && pnpm run build",
     "build:sub-react": "cd sub-react && pnpm build",

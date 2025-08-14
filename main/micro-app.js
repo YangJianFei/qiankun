@@ -16,6 +16,15 @@ const microApps = [
     props: {
       routerBase: '/sub-react'
     }
+  },
+  {
+    name: 'vue3',
+    entry: '//localhost:7105',
+    activeRule: '/vue3',
+    container: '#subapp-container', // 子应用挂载的div
+    props: {
+      routerBase: '/vue3'
+    }
   }
 ]
 
