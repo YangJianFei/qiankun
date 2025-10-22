@@ -1,3 +1,11 @@
+/*
+ * @Description:   
+ * @Author: YangJianFei 1294485765@qq.com
+ * @Date: 2024-09-03 17:00:42
+ * @LastEditTime: 2025-10-22 10:34:05
+ * @LastEditors: YangJianFei 1294485765@qq.com
+ * @FilePath: /qiankun/sub-vue3/src/main.js
+ */
 import './public-path';
 import { createApp } from 'vue';
 import { createRouter, createWebHistory } from 'vue-router';
@@ -23,8 +31,7 @@ function render(props = {}) {
   instance.use(router);
   instance.use(store);
   instance.use(BaiduMap, {
-    ak: "Yp57V71dkOPiXjiN8VdcFRsVELzlVNKK",
-    v: "2.0",
+    ak: "zC6huAhvMoONWxPA8dYOuIgyckdqiL3G"
   });
   instance.mount(container ? container.querySelector('#app') : '#app');
 }
